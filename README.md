@@ -1,6 +1,10 @@
 # System-Level Co-design of Predictive Controllers and Communication Graphs
 
-**Yifei Wu, Tinashe Handina, and Tongxin Li**
+**Yifei WU**<sup>1</sup>, **Tinashe HANDINA**<sup>2</sup>, **Yue CHEN**<sup>3</sup>, **Pengcheng YOU**<sup>4</sup>, **Zhenyi YUAN**<sup>5</sup>, and **Tongxin LI**<sup>1,2</sup>
+
+<sup>1</sup> The Chinese University of Hong Kong, Shenzhen · <sup>2</sup> California Institute of Technology · <sup>3</sup> The Chinese University of Hong Kong · <sup>4</sup> Peking University · <sup>5</sup> The Hong Kong University of Science and Technology (Guangzhou)
+
+Correspondence to [Tongxin Li](mailto:litongxin@cuhk.edu.cn)
 
 [Quick start](#quick-start) · [Reproduce the paper](#reproduce-the-paper) · [Results](#results) · [Citation](#citation)
 
@@ -94,7 +98,7 @@ A black entry in row *i*, column *j* denotes the installed link from bus *j* to 
 
 ```bibtex
 @unpublished{wu2026codesign,
-  author = {Wu, Yifei and Handina, Tinashe and Li, Tongxin},
+  author = {Wu, Yifei and Handina, Tinashe and Chen, Yue and You, Pengcheng and Yuan, Zhenyi and Li, Tongxin},
   title  = {System-Level Co-design of Predictive Controllers and Communication Graphs},
   year   = {2026},
   note   = {Manuscript}
